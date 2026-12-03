@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Send North Star Bakery a pre-order request or general question. Find our location and hours.">
+  <title>North Star Bakery | Contact &amp; Pre-Orders</title>
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to main content</a>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="index.html">
+        <img src="media/bakery-logo.png" alt="North Star Bakery logo">
+        <span>North Star Bakery</span>
+      </a>
+      <nav aria-label="Main navigation">
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="products.html">Products</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="contact.html" aria-current="page">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <section aria-labelledby="contact-heading">
+      <div class="container">
+        <h1 id="contact-heading">Contact &amp; Pre-Orders</h1>
+        <p class="lead">Want something set aside, planning an event, or just have a question? Fill out the form below and we'll reply within one business day.</p>
+
+        <!-- Audio welcome message with fallback -->
+        <div class="card">
+          <h2>A Message From Our Bakers</h2>
+          <audio controls preload="metadata">
+            <source src="media/bakery-welcome.mp3" type="audio/mpeg">
+            <p>Your browser doesn't support embedded audio. You can <a href="media/bakery-welcome.mp3">download our welcome message</a> instead.</p>
+          </audio>
+        </div>
+      </div>
+    </section>
+
+    <!-- Inquiry and pre-order form -->
+    <section class="section-alt" aria-labelledby="form-heading">
+      <div class="container">
+        <h2 id="form-heading">Inquiry &amp; Pre-Order Request</h2>
+        <p>Fields marked <span class="required">*</span> are required.</p>
+
+        <form action="#" method="post">
+          <fieldset>
+            <legend>Your Information</legend>
+            <div class="field">
+              <label for="name">Name <span class="required">*</span></label>
+              <input type="text" id="name" name="name" autocomplete="name" required>
+            </div>
+            <div class="field">
+              <label for="email">Email <span class="required">*</span></label>
+              <input type="email" id="email" name="email" autocomplete="email" placeholder="you@example.com" required>
+            </div>
+          </fieldset>
+
+          <fieldset>
+            <legend>Request Details</legend>
+
+            <div class="field radio-group" role="radiogroup" aria-labelledby="request-type-label">
+              <span id="request-type-label" class="label-text"><strong>Request type <span class="required">*</span></strong></span><br>
+              <label><input type="radio" name="request-type" value="pre-order" required checked> Pre-order</label>
+              <label><input type="radio" name="request-type" value="event"> Event or custom cake</label>
+              <label><input type="radio" name="request-type" value="question"> General question</label>
+            </div>
+
+            <div class="field">
+              <label for="pickup-date">Pickup date
+                <span class="hint">Pre-orders need 24 hours' notice. Cakes need 48 hours.</span>
+              </label>
+              <input type="date" id="pickup-date" name="pickup-date" min="2026-12-03">
+            </div>
+
+            <div class="field">
+              <label for="category">Product category</label>
+              <select id="category" name="category">
+                <option value="">Choose a category</option>
+                <option value="breads">Breads</option>
+                <option value="pastries">Pastries</option>
+                <option value="cakes">Cakes</option>
+                <option value="mixed">A mix of items</option>
+              </select>
+            </div>
+
+            <div class="field">
+              <label for="item-details">Item details <span class="required">*</span>
+                <span class="hint">Tell us what you'd like and how many, or type your question.</span>
+              </label>
+              <textarea id="item-details" name="item-details" rows="5" required placeholder="Example: 2 Country Sourdough loaves and 1 dozen butter croissants"></textarea>
+            </div>
+
+            <div class="field">
+              <label for="allergy-notes">Allergy notes (if applicable)
+                <span class="hint">Our kitchen handles wheat, dairy, eggs, and tree nuts.</span>
+              </label>
+              <textarea id="allergy-notes" name="allergy-notes" rows="3" placeholder="Example: nut allergy in the family"></textarea>
+            </div>
+          </fieldset>
+
+          <button type="submit" class="btn">Send Request</button>
+        </form>
+      </div>
+    </section>
+
+    <!-- Location and hours -->
+    <section aria-labelledby="location-heading">
+      <div class="container split">
+        <div>
+          <h2 id="location-heading">Location</h2>
+          <address>
+            <strong>North Star Bakery</strong><br>
+            412 Maple Street<br>
+            Northfield, MN 55057
+          </address>
+          <p>Phone: <a href="tel:+15555550142">(555) 555-0142</a><br>
+             Email: <a href="mailto:hello@northstarbakery.example">hello@northstarbakery.example</a></p>
+          <p>Street parking is available on Maple Street, and we're a short walk from the Main Street bus stop.</p>
+        </div>
+        <div class="card">
+          <h2>Hours of Operation</h2>
+          <table class="hours">
+            <caption class="hint">Pre-orders ready for pickup after 8:00 a.m.</caption>
+            <tr><th scope="row">Monday</th><td>Closed</td></tr>
+            <tr><th scope="row">Tuesday</th><td>6:30 a.m. – 6:00 p.m.</td></tr>
+            <tr><th scope="row">Wednesday</th><td>6:30 a.m. – 6:00 p.m.</td></tr>
+            <tr><th scope="row">Thursday</th><td>6:30 a.m. – 6:00 p.m.</td></tr>
+            <tr><th scope="row">Friday</th><td>6:30 a.m. – 6:00 p.m.</td></tr>
+            <tr><th scope="row">Saturday</th><td>7:00 a.m. – 4:00 p.m.</td></tr>
+            <tr><th scope="row">Sunday</th><td>7:00 a.m. – 1:00 p.m.</td></tr>
+          </table>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div>
+        <h2>North Star Bakery</h2>
+        <p>Baked by hand, shared with the neighborhood.</p>
+      </div>
+      <div>
+        <h2>Find Us</h2>
+        <p>412 Maple Street, Northfield, MN 55057<br>(555) 555-0142</p>
+      </div>
+      <div>
+        <h2>Quick Links</h2>
+        <p><a href="products.html">Products</a> · <a href="about.html">About</a> · <a href="contact.html">Pre-Order</a></p>
+      </div>
+    </div>
+    <div class="container">
+      <p><small>&copy; 2026 North Star Bakery. All rights reserved.</small></p>
+    </div>
+  </footer>
+</body>
+</html>
